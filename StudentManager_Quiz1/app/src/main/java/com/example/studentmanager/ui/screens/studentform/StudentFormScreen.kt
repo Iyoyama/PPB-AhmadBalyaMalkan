@@ -139,8 +139,8 @@ fun StudentFormScreen(
                 }
                 Button(
                     onClick = {
-                        if (isEditing) {
-                            studentVM.updateStudent(studentToEdit!!.uid, nimInput, nameInput, programInput)
+                        if (studentToEdit != null) {
+                            studentVM.updateStudent(studentToEdit.uid, nimInput, nameInput, programInput)
                         } else {
                             studentVM.addStudent(nimInput, nameInput, programInput)
                         }

@@ -1,14 +1,13 @@
 package com.example.studentmanager.data
 
 import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
-import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.SupervisorJob
 
 class StudentViewModel : ViewModel() {
 
@@ -24,8 +23,6 @@ class StudentViewModel : ViewModel() {
     private val _keyword = MutableStateFlow("")
     val keyword: StateFlow<String> = _keyword.asStateFlow()
 
-    private val flowScope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
-
     val visibleStudents: StateFlow<List<Student>> = combine(_studentList, _keyword) { currentList, currentKeyword ->
         if (currentKeyword.isBlank()) {
             currentList
@@ -36,7 +33,7 @@ class StudentViewModel : ViewModel() {
                     it.studyProgram.contains(currentKeyword, ignoreCase = true)
             }
         }
-    }.stateIn(flowScope, kotlinx.coroutines.flow.SharingStarted.WhileSubscribed(5000), initialStudents)
+    }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), initialStudents)
 
     fun onSearchQueryChange(text: String) {
         _keyword.value = text

@@ -8,4 +8,3 @@ object Routes {
 
     fun editStudent(uid: String) = "edit_student/$uid"
 }
-buatkan file mdj biar langsung bisa di baca, buat yang rapih agar tidak terlihar seperti kerjaan GPT, sehingga terlihat seperti pekerjaan yang aku buat
