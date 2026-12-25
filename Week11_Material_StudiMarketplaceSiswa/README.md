@@ -11,6 +11,7 @@
 
 ## 🚀 Fitur Utama
 
+
 - 🎨 **Splash Screen**: Layar pembuka aplikasi berdurasi 2 detik dengan animasi loading modern.
 - 🔐 **Autentikasi (Login Screen)**: Form login dengan validasi field, toggle visibilitas password, keyboard IME action, serta akun demo (`siswa` / `123456`).
 - 🛒 **Katalog Produk Adaptif (`HomeScreen`)**: Menampilkan daftar produk siswa dalam bentuk Grid Adaptif yang otomatis menyesuaikan ukuran layar smartphone maupun tablet, lengkap dengan *Empty State*.

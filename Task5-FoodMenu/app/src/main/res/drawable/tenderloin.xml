@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Background -->
+    <path
+        android:fillColor="#EFEBE9"
+        android:pathData="M0,0h120v120h-120z" />
+    <!-- Plate -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,20a40,40 0,1 0,0 80a40,40 0,1 0,0 -80z" />
+    <!-- Mashed potato -->
+    <path
+        android:fillColor="#FFF59D"
+        android:pathData="M44,58a14,12 0,1 0,0 24a14,12 0,1 0,0 -24z" />
+    <!-- Steak -->
+    <path
+        android:fillColor="#6D4C41"
+        android:pathData="M56,42c16,-6 32,4 28,22c-3,14 -18,22 -30,16c-10,-5 -10,-32 2,-38z" />
+    <!-- Grill marks -->
+    <path
+        android:strokeColor="#3E2723"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M54,54L74,46M56,64L78,56M58,74L76,67" />
+    <!-- Herb garnish -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M42,66a3.5,3.5 0,1 0,0 7a3.5,3.5 0,1 0,0 -7z" />
+</vector>
